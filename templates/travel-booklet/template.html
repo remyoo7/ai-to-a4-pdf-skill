@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ doc.title }}</title>
+  <style>{% include "_shared/base.css" %}</style>
+</head>
+<body>
+  <section class="cover">
+    <p class="kicker">Travel Booklet</p>
+    <h1>{{ doc.title }}</h1>
+    <p>{{ doc.summary }}</p>
+  </section>
+  <main>
+    {% for item in doc.items_list %}
+    <section class="day">
+      <h2>{{ item.title or item.day }}</h2>
+      <p>{{ item.description }}</p>
+    </section>
+    {% else %}
+    <section><h2>Itinerary</h2><p>No itinerary items supplied.</p></section>
+    {% endfor %}
+    {% include "_shared/tables.html" %}
+    {% include "_shared/sections.html" %}
+  </main>
+</body>
+</html>

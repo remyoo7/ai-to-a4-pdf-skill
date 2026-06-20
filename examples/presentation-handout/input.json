@@ -1,0 +1,10 @@
+{
+  "title": "Quarterly Strategy Briefing",
+  "summary": "A fictional presentation converted into an A4 handout for executive review.",
+  "sections": [
+    {"heading": "Market Context", "body": "Demand is stable in core accounts, with emerging pressure on mid-market pricing."},
+    {"heading": "Operating Priorities", "body": "Protect service quality, improve account planning, and reduce manual reporting."},
+    {"heading": "Decision Points", "body": "Approve the pilot team, confirm implementation budget, and nominate business owners."},
+    {"heading": "Closing Summary", "body": "The proposed pilot is a controlled way to validate operating improvements before scaling."}
+  ]
+}

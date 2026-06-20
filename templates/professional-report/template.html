@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ doc.title }}</title>
+  <style>{% include "_shared/base.css" %}</style>
+</head>
+<body>
+  <section class="cover">
+    <p class="kicker">Professional Report</p>
+    <h1>{{ doc.title }}</h1>
+    <p>{{ doc.subtitle }}</p>
+    <p class="meta">Prepared for {{ doc.prepared_for or "the client" }}{% if doc.date %} | {{ doc.date }}{% endif %}</p>
+  </section>
+  <main>
+    <section class="panel">
+      <h2>Executive Summary</h2>
+      <p>{{ doc.summary }}</p>
+    </section>
+    <section>
+      <h2>Key Findings</h2>
+      <ul>{% for item in doc.findings %}<li>{{ item }}</li>{% else %}<li>No findings supplied.</li>{% endfor %}</ul>
+    </section>
+    <section class="recommendation">
+      <h2>Recommendation</h2>
+      <ul>{% for item in doc.recommendations %}<li>{{ item }}</li>{% else %}<li>No recommendation supplied.</li>{% endfor %}</ul>
+    </section>
+    {% include "_shared/tables.html" %}
+    {% include "_shared/sections.html" %}
+  </main>
+</body>
+</html>

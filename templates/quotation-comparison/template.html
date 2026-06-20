@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ doc.title }}</title>
+  <style>{% include "_shared/base.css" %}</style>
+</head>
+<body>
+  <section class="cover">
+    <p class="kicker">Quotation Comparison</p>
+    <h1>{{ doc.title }}</h1>
+    <p>{{ doc.summary }}</p>
+    <p class="meta">{{ doc.confidentiality }}</p>
+  </section>
+  <main>
+    <section class="notice">
+      <h2>Disclaimer</h2>
+      <p>Final selection may require technical review, background verification, and commercial clarification.</p>
+    </section>
+    <section>
+      <h2>Supplier Comparison</h2>
+      {% include "_shared/cards.html" %}
+    </section>
+    {% include "_shared/tables.html" %}
+    {% include "_shared/sections.html" %}
+  </main>
+</body>
+</html>

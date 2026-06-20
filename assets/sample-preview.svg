@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420" role="img" aria-label="Sample PDF preview">
+  <rect width="600" height="420" fill="#f6f8fa"/>
+  <rect x="170" y="28" width="260" height="364" rx="6" fill="#ffffff" stroke="#c9d1d9"/>
+  <rect x="196" y="62" width="120" height="16" fill="#2364aa"/>
+  <rect x="196" y="104" width="198" height="8" fill="#8b949e"/>
+  <rect x="196" y="124" width="180" height="8" fill="#8b949e"/>
+  <rect x="196" y="158" width="198" height="34" fill="#eef2f6"/>
+  <rect x="196" y="220" width="198" height="1" fill="#d7dce2"/>
+  <rect x="196" y="242" width="198" height="1" fill="#d7dce2"/>
+  <rect x="196" y="264" width="198" height="1" fill="#d7dce2"/>
+</svg>

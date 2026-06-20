@@ -1,0 +1,21 @@
+{
+  "title": "Kyoto Study Trip Booklet",
+  "summary": "A fictional four-day study itinerary with transport, accommodation, emergency notes, and budget summary.",
+  "items": [
+    {"day": "Day 1 - Arrival", "description": "Arrive at Kansai International Airport, transfer to Kyoto, evening orientation walk."},
+    {"day": "Day 2 - Heritage Survey", "description": "Morning temple district visit, afternoon notes session, group dinner."},
+    {"day": "Day 3 - Urban Systems", "description": "Rail station study, market visit, independent research block."},
+    {"day": "Day 4 - Departure", "description": "Checkout, final briefing, transfer to airport."}
+  ],
+  "tables": [
+    {
+      "title": "Budget Summary",
+      "headers": ["Category", "Estimated Cost"],
+      "rows": [["Transport", "USD 220"], ["Accommodation", "USD 480"], ["Meals", "USD 180"], ["Contingency", "USD 120"]]
+    }
+  ],
+  "sections": [
+    {"heading": "Emergency Details", "body": "Carry passport copies, insurance details, and the group contact card at all times."},
+    {"heading": "Packing Checklist", "body": "Comfortable shoes, rain jacket, notebook, adapter, medication, and reusable bottle."}
+  ]
+}

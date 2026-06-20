@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If this project helps your work, please cite it."
+title: "AI to A4 PDF Skill"
+version: "0.1.0"
+date-released: "2026-06-20"
+authors:
+  - name: "AI to A4 PDF contributors"
+license: "MIT"

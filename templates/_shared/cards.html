@@ -1,0 +1,10 @@
+<div class="grid">
+  {% for item in doc.items_list %}
+  <article class="profile">
+    <h3>{{ item.name or item.title }}</h3>
+    <p>{{ item.description }}</p>
+  </article>
+  {% else %}
+  <article class="profile"><h3>No profiles supplied</h3><p>Add supplier or tenderer details in the input file.</p></article>
+  {% endfor %}
+</div>

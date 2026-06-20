@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ doc.title }}</title>
+  <style>{% include "_shared/base.css" %}</style>
+</head>
+<body>
+  <section class="cover">
+    <p class="kicker">Standardised Resume</p>
+    <h1>{{ doc.title }}</h1>
+    <p>{{ doc.summary }}</p>
+  </section>
+  <main>
+    {% include "_shared/sections.html" %}
+    {% include "_shared/tables.html" %}
+  </main>
+</body>
+</html>

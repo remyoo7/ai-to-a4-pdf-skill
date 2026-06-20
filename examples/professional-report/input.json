@@ -1,0 +1,35 @@
+{
+  "title": "Facilities Upgrade Executive Report",
+  "subtitle": "Initial options review",
+  "prepared_for": "Northpoint Holdings",
+  "prepared_by": "Example Consulting Studio",
+  "date": "2026-06-20",
+  "summary": "This fictional report compares three facilities upgrade options and recommends a phased implementation to control disruption and capital exposure.",
+  "findings": [
+    "Option B provides the best balance of cost, delivery risk, and operational continuity.",
+    "Two critical assumptions require client confirmation before procurement.",
+    "A staged rollout reduces business interruption compared with a single shutdown."
+  ],
+  "recommendations": [
+    "Proceed with detailed design for Option B.",
+    "Confirm operational blackout periods before tendering.",
+    "Use a separate risk allowance for unknown site conditions."
+  ],
+  "tables": [
+    {
+      "title": "Option Summary",
+      "headers": ["Option", "Indicative Cost", "Duration", "Observation"],
+      "rows": [
+        ["A", "USD 410,000", "10 weeks", "Lowest disruption but limited capacity improvement"],
+        ["B", "USD 520,000", "14 weeks", "Best overall value"],
+        ["C", "USD 690,000", "18 weeks", "Highest performance but higher delivery risk"]
+      ]
+    }
+  ],
+  "appendices": [
+    {
+      "heading": "Assumptions",
+      "body": "Figures are fictional and provided only to demonstrate document layout."
+    }
+  ]
+}

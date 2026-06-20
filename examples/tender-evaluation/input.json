@@ -1,0 +1,25 @@
+{
+  "title": "Warehouse Package Tender Evaluation",
+  "summary": "Fictional commercial evaluation of three tenderers for a warehouse upgrade package.",
+  "tables": [
+    {
+      "title": "Corrected Tender Sums",
+      "headers": ["Tenderer", "Submitted Sum", "Corrections", "Corrected Sum", "Qualification"],
+      "rows": [
+        ["Helio Contractors", "USD 1,250,000", "USD 12,000", "USD 1,262,000", "Excludes night work"],
+        ["Meridian Projects", "USD 1,310,000", "None", "USD 1,310,000", "Includes provisional allowance"],
+        ["Quarry Lane Build", "USD 1,180,000", "USD 95,000", "USD 1,275,000", "Several rate anomalies"]
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Commercial Assessment",
+      "body": "Meridian Projects offers the most complete submission, while Quarry Lane Build requires clarification of abnormally low and high line items."
+    },
+    {
+      "heading": "Recommendation",
+      "body": "Proceed with post-tender clarification for Meridian Projects and Quarry Lane Build before final award recommendation."
+    }
+  ]
+}

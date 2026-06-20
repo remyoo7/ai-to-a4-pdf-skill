@@ -1,0 +1,9 @@
+{
+  "title": "Alex Tan",
+  "summary": "Project manager with fictional experience in fit-out delivery, procurement coordination, and stakeholder reporting.",
+  "sections": [
+    {"heading": "Experience", "body": "Senior Project Manager, Example Developments. Managed commercial interiors and reporting workflows."},
+    {"heading": "Skills", "body": "Procurement, stakeholder coordination, contract administration, schedule control."},
+    {"heading": "Education", "body": "Bachelor of Built Environment, Fictional University."}
+  ]
+}

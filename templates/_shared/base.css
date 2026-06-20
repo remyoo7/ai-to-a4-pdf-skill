@@ -1,0 +1,166 @@
+@page {
+  size: A4;
+  margin: 18mm 16mm 20mm;
+  @bottom-center {
+    content: "Page " counter(page) " of " counter(pages);
+    color: #5f6b7a;
+    font-size: 8pt;
+  }
+}
+
+@page cover {
+  margin: 0;
+  @bottom-center {
+    content: "";
+  }
+}
+
+:root {
+  --ink: #20252d;
+  --muted: #5f6b7a;
+  --line: #d7dce2;
+  --panel: #f5f7f9;
+  --accent: #2364aa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: var(--ink);
+  font-family: "Helvetica", "Arial", sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.45;
+  margin: 0;
+  orphans: 3;
+  widows: 3;
+}
+
+.cover {
+  background: #f6f8fa;
+  border-left: 12mm solid var(--accent);
+  min-height: 297mm;
+  padding: 40mm 22mm;
+  page: cover;
+}
+
+.kicker,
+.meta,
+.caption,
+footer {
+  color: var(--muted);
+  font-size: 8.5pt;
+}
+
+h1,
+h2,
+h3 {
+  break-after: avoid;
+  color: var(--ink);
+  margin: 0 0 4mm;
+}
+
+h1 {
+  font-size: 28pt;
+  line-height: 1.05;
+}
+
+h2 {
+  border-bottom: 0.4mm solid var(--line);
+  font-size: 17pt;
+  margin-top: 9mm;
+  padding-bottom: 2mm;
+}
+
+h3 {
+  font-size: 12.5pt;
+  margin-top: 5mm;
+}
+
+main {
+  padding: 0;
+}
+
+.section,
+.panel,
+.profile,
+.day,
+.signature {
+  break-inside: avoid;
+}
+
+.panel,
+.recommendation,
+.notice {
+  background: var(--panel);
+  border-left: 1.2mm solid var(--accent);
+  margin: 5mm 0;
+  padding: 4mm 5mm;
+}
+
+.grid {
+  display: grid;
+  gap: 4mm;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.kpis {
+  display: grid;
+  gap: 3mm;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.kpi {
+  border: 0.3mm solid var(--line);
+  padding: 3mm;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 4mm 0;
+  table-layout: fixed;
+  width: 100%;
+}
+
+thead {
+  display: table-header-group;
+}
+
+tfoot {
+  display: table-footer-group;
+}
+
+tr,
+td,
+th {
+  break-inside: avoid;
+}
+
+th {
+  background: #eef2f6;
+  color: #1f2933;
+  font-weight: 700;
+}
+
+td,
+th {
+  border: 0.25mm solid var(--line);
+  overflow-wrap: anywhere;
+  padding: 2.2mm;
+  text-align: left;
+  vertical-align: top;
+}
+
+img {
+  height: auto;
+  max-width: 100%;
+}
+
+.page-break {
+  break-before: page;
+}
+
+.toc a::after {
+  content: leader(".") target-counter(attr(href), page);
+}

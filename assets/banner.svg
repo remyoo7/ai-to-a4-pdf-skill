@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="AI to A4 PDF banner">
+  <rect width="1200" height="360" fill="#f6f8fa"/>
+  <rect x="96" y="54" width="210" height="252" rx="8" fill="#ffffff" stroke="#c9d1d9" stroke-width="4"/>
+  <rect x="128" y="96" width="146" height="16" fill="#2364aa"/>
+  <rect x="128" y="136" width="124" height="10" fill="#8b949e"/>
+  <rect x="128" y="160" width="146" height="10" fill="#8b949e"/>
+  <rect x="128" y="184" width="100" height="10" fill="#8b949e"/>
+  <text x="360" y="150" font-family="Arial, sans-serif" font-size="56" font-weight="700" fill="#20252d">AI to A4 PDF</text>
+  <text x="360" y="205" font-family="Arial, sans-serif" font-size="25" fill="#5f6b7a">Professional print-ready documents from structured content</text>
+</svg>

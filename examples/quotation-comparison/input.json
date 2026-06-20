@@ -1,0 +1,26 @@
+{
+  "title": "Office Fit-Out Quotation Comparison",
+  "summary": "Comparison of three fictional suppliers for a small office fit-out package.",
+  "items": [
+    {"name": "Aster Build", "description": "Lowest price; excludes after-hours work."},
+    {"name": "Bluebeam Interiors", "description": "Balanced scope with clear preliminaries."},
+    {"name": "Civic Works", "description": "Highest price; includes extended warranty."}
+  ],
+  "tables": [
+    {
+      "title": "Commercial Comparison",
+      "headers": ["Supplier", "Quoted Sum", "Exclusions", "Commercial Observation"],
+      "rows": [
+        ["Aster Build", "USD 184,500", "Permits, after-hours work", "Clarify programme and exclusions."],
+        ["Bluebeam Interiors", "USD 196,200", "Authority fees", "Most complete commercial submission."],
+        ["Civic Works", "USD 218,900", "None stated", "Premium may reflect warranty allowance."]
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Recommendation",
+      "body": "Shortlist Bluebeam Interiors subject to technical review, background checks, and final commercial clarification."
+    }
+  ]
+}
